@@ -309,6 +309,37 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "PRS4436": {
+      "flight_number": "PRS4436",
+      "airline": {
+        "en": "Pars Air",
+        "fa": "پارس"
+      },
+      "airport": {
+        "en": "Abadan",
+        "fa": "آبادان"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T20:45:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "CRJ200",
+      "first_seen": "2026-12-31T02:53:26+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {
