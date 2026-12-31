@@ -285,12 +285,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست11:20 | دریافت بار"
+        "fa": "نشست11:20 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -371,6 +371,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T12:22:27+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست11:20 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست11:20 | پایان دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -386,16 +411,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T12:15:00",
-      "estimated": "2026-12-31T12:25:00",
-      "actual": null,
-      "dispatch_status": null,
+      "estimated": null,
+      "actual": "2026-12-31T12:15:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
       "remark": {
-        "en": "Arrival Announced",
-        "fa": "اعلام ورود"
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "اعلام ورود"
+        "fa": "نشست12:15 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -433,6 +461,46 @@
               {
                 "en": null,
                 "fa": "اعلام ورود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T12:22:27+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-31T12:25:00",
+              null
+            ],
+            "actual": [
+              null,
+              "2026-12-31T12:15:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": null,
+                "fa": "نشست12:15 | دریافت بار"
               }
             ]
           }
@@ -1035,12 +1103,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "board_status": {
         "en": null,
-        "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+        "fa": "پذیرش مسافر | در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "3",
@@ -1095,6 +1163,31 @@
               {
                 "en": null,
                 "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T12:22:27+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر | در حال سوار شدن"
               }
             ]
           }
