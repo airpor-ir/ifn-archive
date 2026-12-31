@@ -785,16 +785,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T15:50:00",
-      "estimated": null,
+      "estimated": "2026-12-31T16:40:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Arrival Announced",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "اعلام ورود"
       },
       "belt": null,
       "board_registration": null,
@@ -802,7 +802,41 @@
       "first_seen": "2026-12-30T22:38:47+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T16:11:37+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T16:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "اعلام ورود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "RAI7512": {
       "flight_number": "RAI7512",
@@ -816,16 +850,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T16:30:00",
-      "estimated": null,
+      "estimated": "2026-12-31T16:40:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Arrival Announced",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "اعلام ورود"
       },
       "belt": null,
       "board_registration": null,
@@ -833,7 +867,41 @@
       "first_seen": "2026-12-30T22:38:47+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T16:11:37+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T16:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "اعلام ورود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "KIS7144": {
       "flight_number": "KIS7144",
@@ -1817,12 +1885,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+        "en": "Check-in Closed",
+        "fa": "پایان پذیرش مسافر"
       },
       "board_status": {
         "en": null,
-        "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+        "fa": "ورود به سالن بازرسی | پایان پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "2",
@@ -1877,6 +1945,31 @@
               {
                 "en": null,
                 "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T16:11:37+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پایان پذیرش مسافر"
               }
             ]
           }
