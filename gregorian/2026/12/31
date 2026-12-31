@@ -1179,12 +1179,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست20:45 | دریافت بار"
+        "fa": "نشست20:45 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -1265,6 +1265,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T21:41:34+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست20:45 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست20:45 | پایان دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1287,12 +1312,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست20:45 | دریافت بار"
+        "fa": "نشست20:45 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -1370,6 +1395,31 @@
               {
                 "en": null,
                 "fa": "نشست20:45 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T21:41:34+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست20:45 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست20:45 | پایان دریافت بار"
               }
             ]
           }
@@ -1472,8 +1522,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T21:31:58+03:30",
+      "gone_at": "2026-12-31T21:41:34+03:30",
       "history": [
         {
           "at": "2026-12-31T08:02:09+03:30",
