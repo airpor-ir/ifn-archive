@@ -1083,12 +1083,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست17:20 | دریافت بار"
+        "fa": "نشست17:20 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -1129,6 +1129,31 @@
               {
                 "en": null,
                 "fa": "نشست17:20 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T18:11:34+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست17:20 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست17:20 | پایان دریافت بار"
               }
             ]
           }
@@ -2273,15 +2298,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T16:50:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+      "actual": "2026-12-31T18:10:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "آماده پرواز"
+        "fa": "پروازکرد18:10"
       },
       "gate": null,
       "check_in_text": "14-15",
@@ -2411,6 +2436,39 @@
               {
                 "en": null,
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T18:11:34+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T18:10:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد18:10"
               }
             ]
           }
@@ -2604,16 +2662,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T18:15:00",
-      "estimated": null,
+      "estimated": "2026-12-31T18:10:00",
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
         "en": null,
-        "fa": "در حال سوار شدن"
+        "fa": "آماده پرواز"
       },
       "gate": null,
       "check_in_text": "2-3",
@@ -2693,6 +2751,35 @@
               {
                 "en": null,
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T18:11:34+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T18:10:00"
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "آماده پرواز"
               }
             ]
           }
