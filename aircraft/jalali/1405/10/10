@@ -1,0 +1,28 @@
+{
+  "arrivals": {
+    "SHI4306": {
+      "flight_number": "SHI4306",
+      "registration": "EP-FST",
+      "type": "B733",
+      "icao24": "731a74",
+      "tracked_from": "2026-12-31T08:01:53+03:30",
+      "tracked_to": "2026-12-31T08:33:54+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  },
+  "departures": {
+    "SHI4307": {
+      "flight_number": "SHI4307",
+      "registration": "EP-FST",
+      "type": "B733",
+      "icao24": "731a74",
+      "tracked_from": "2026-12-31T09:38:43+03:30",
+      "tracked_to": "2026-12-31T09:38:43+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  }
+}

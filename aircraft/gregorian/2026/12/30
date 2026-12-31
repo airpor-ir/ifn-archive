@@ -1,0 +1,248 @@
+{
+  "arrivals": {
+    "SHI4306": {
+      "flight_number": "SHI4306",
+      "registration": "EP-FSI",
+      "type": "B733",
+      "icao24": "731a69",
+      "tracked_from": "2026-12-30T11:12:57+03:30",
+      "tracked_to": "2026-12-30T11:12:57+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "PYA2368": {
+      "flight_number": "PYA2368",
+      "registration": "EP-PUR",
+      "type": null,
+      "icao24": "7342b2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "DZD9435": {
+      "flight_number": "DZD9435",
+      "registration": "EP-DZH",
+      "type": "RJ85",
+      "icao24": "731348",
+      "tracked_from": "2026-12-30T11:35:42+03:30",
+      "tracked_to": "2026-12-30T11:35:42+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "KRU2581": {
+      "flight_number": "KRU2581",
+      "registration": "EP-NFA",
+      "type": "F100",
+      "icao24": "7338c1",
+      "tracked_from": "2026-12-30T11:24:58+03:30",
+      "tracked_to": "2026-12-30T11:24:58+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "DZD9439": {
+      "flight_number": "DZD9439",
+      "registration": "EP-DZI",
+      "type": null,
+      "icao24": "731349",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "TBZ5653": {
+      "flight_number": "TBZ5653",
+      "registration": "EP-TAF",
+      "type": "B733",
+      "icao24": "735026",
+      "tracked_from": "2026-12-30T14:54:12+03:30",
+      "tracked_to": "2026-12-30T14:54:12+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "ISP1819": {
+      "flight_number": "ISP1819",
+      "registration": "EP-JIA",
+      "type": "B733",
+      "icao24": "732921",
+      "tracked_from": "2026-12-30T14:23:00+03:30",
+      "tracked_to": "2026-12-30T14:23:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SHI8303": {
+      "flight_number": "SHI8303",
+      "registration": "EP-FSV",
+      "type": "B733",
+      "icao24": "731a76",
+      "tracked_from": "2026-12-30T11:42:27+03:30",
+      "tracked_to": "2026-12-30T12:28:39+03:30",
+      "sources": [
+        "adsb.lol"
+      ]
+    },
+    "SHI4370": {
+      "flight_number": "SHI4370",
+      "registration": "EP-FSI",
+      "type": "B733",
+      "icao24": "731a69",
+      "tracked_from": "2026-12-30T15:03:09+03:30",
+      "tracked_to": "2026-12-30T15:03:09+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SJT8616": {
+      "flight_number": "SJT8616",
+      "registration": "EP-JEK",
+      "type": null,
+      "icao24": "7328ab",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "MEH4174": {
+      "flight_number": "MEH4174",
+      "registration": "EP-MRE",
+      "type": "B734",
+      "icao24": "733645",
+      "tracked_from": "2026-12-30T11:43:36+03:30",
+      "tracked_to": "2026-12-30T12:53:04+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "RAI7513": {
+      "flight_number": "RAI7513",
+      "registration": "EP-NEB",
+      "type": null,
+      "icao24": "7338a2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI4371": {
+      "flight_number": "SHI4371",
+      "registration": "EP-FSI",
+      "type": "B733",
+      "icao24": "731a69",
+      "tracked_from": "2026-12-30T13:42:24+03:30",
+      "tracked_to": "2026-12-30T13:43:24+03:30",
+      "sources": [
+        "adsb.lol"
+      ]
+    },
+    "DZD9434": {
+      "flight_number": "DZD9434",
+      "registration": "EP-DZH",
+      "type": "RJ85",
+      "icao24": "731348",
+      "tracked_from": "2026-12-30T12:54:31+03:30",
+      "tracked_to": "2026-12-30T12:54:31+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "PYA2369": {
+      "flight_number": "PYA2369",
+      "registration": "EP-PUR",
+      "type": null,
+      "icao24": "7342b2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "KRU2580": {
+      "flight_number": "KRU2580",
+      "registration": "EP-NFA",
+      "type": "F100",
+      "icao24": "7338c1",
+      "tracked_from": "2026-12-30T13:06:41+03:30",
+      "tracked_to": "2026-12-30T13:06:41+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "DZD9438": {
+      "flight_number": "DZD9438",
+      "registration": "EP-DZI",
+      "type": null,
+      "icao24": "731349",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "TBZ5654": {
+      "flight_number": "TBZ5654",
+      "registration": "EP-TAF",
+      "type": "B733",
+      "icao24": "735026",
+      "tracked_from": "2026-12-30T16:51:02+03:30",
+      "tracked_to": "2026-12-30T16:51:02+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "ISP1818": {
+      "flight_number": "ISP1818",
+      "registration": "EP-JIA",
+      "type": "B733",
+      "icao24": "732921",
+      "tracked_from": "2026-12-30T16:58:00+03:30",
+      "tracked_to": "2026-12-30T16:58:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SHI5571": {
+      "flight_number": "SHI5571",
+      "registration": "EP-FSL",
+      "type": null,
+      "icao24": "731a6c",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI4307": {
+      "flight_number": "SHI4307",
+      "registration": "EP-FSI",
+      "type": "B733",
+      "icao24": "731a69",
+      "tracked_from": "2026-12-30T17:28:00+03:30",
+      "tracked_to": "2026-12-30T19:08:48+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SJT8617": {
+      "flight_number": "SJT8617",
+      "registration": "EP-JEK",
+      "type": "E145",
+      "icao24": "7328ab",
+      "tracked_from": "2026-12-30T23:03:54+03:30",
+      "tracked_to": "2026-12-30T23:30:50+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  }
+}
