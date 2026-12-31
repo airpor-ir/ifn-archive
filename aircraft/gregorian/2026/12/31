@@ -10,6 +10,17 @@
       "sources": [
         "flightradar24"
       ]
+    },
+    "RAI7512": {
+      "flight_number": "RAI7512",
+      "registration": "EP-NEC",
+      "type": null,
+      "icao24": "7338a3",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
     }
   },
   "departures": {
@@ -22,6 +33,17 @@
       "tracked_to": "2026-12-31T09:38:43+03:30",
       "sources": [
         "flightradar24"
+      ]
+    },
+    "RAI7513": {
+      "flight_number": "RAI7513",
+      "registration": "EP-NEC",
+      "type": null,
+      "icao24": "7338a3",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
       ]
     }
   }
