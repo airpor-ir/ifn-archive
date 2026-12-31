@@ -416,6 +416,39 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "DZD9434": {
+      "flight_number": "DZD9434",
+      "airline": {
+        "en": "Yazd Airways",
+        "fa": "یزد ایر"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T18:10:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "CRJ200",
+      "first_seen": "2027-01-01T00:21:32+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   }
 }
