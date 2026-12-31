@@ -278,6 +278,37 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "SJT8616": {
+      "flight_number": "SJT8616",
+      "airline": {
+        "en": "AsaJet",
+        "fa": "آساجت"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T20:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "EMB145",
+      "first_seen": "2027-01-01T02:31:33+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {
@@ -541,6 +572,39 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2027-01-01T01:51:33+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "IRA5309": {
+      "flight_number": "IRA5309",
+      "airline": {
+        "en": "Iran Air",
+        "fa": "ایران ایر"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "flight_type": "international",
+      "scheduled": "2027-01-01T20:20:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "A330",
+      "first_seen": "2027-01-01T02:31:33+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
