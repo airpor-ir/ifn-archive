@@ -1,0 +1,28 @@
+{
+  "arrivals": {
+    "ISP1819": {
+      "flight_number": "ISP1819",
+      "registration": "EP-JIA",
+      "type": "B733",
+      "icao24": "732921",
+      "tracked_from": "2027-01-01T11:08:00+03:30",
+      "tracked_to": "2027-01-01T11:08:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  },
+  "departures": {
+    "ISP1818": {
+      "flight_number": "ISP1818",
+      "registration": "EP-JIA",
+      "type": "B733",
+      "icao24": "732921",
+      "tracked_from": "2027-01-01T13:42:00+03:30",
+      "tracked_to": "2027-01-01T13:42:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  }
+}
