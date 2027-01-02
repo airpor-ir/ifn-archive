@@ -1,5 +1,49 @@
 {
   "arrivals": {
+    "KRU2667": {
+      "flight_number": "KRU2667",
+      "registration": "EP-NFA",
+      "type": "F100",
+      "icao24": "7338c1",
+      "tracked_from": "2027-01-01T08:05:51+03:30",
+      "tracked_to": "2027-01-01T08:05:51+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "KRU2673": {
+      "flight_number": "KRU2673",
+      "registration": "EP-OPI",
+      "type": "F100",
+      "icao24": "733e09",
+      "tracked_from": "2027-01-01T08:20:17+03:30",
+      "tracked_to": "2027-01-01T08:20:17+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "TKN3134": {
+      "flight_number": "TKN3134",
+      "registration": "EP-LEF",
+      "type": "B733",
+      "icao24": "7330a6",
+      "tracked_from": "2027-01-01T11:03:27+03:30",
+      "tracked_to": "2027-01-01T11:03:27+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "TBZ5653": {
+      "flight_number": "TBZ5653",
+      "registration": "EP-TAF",
+      "type": "B733",
+      "icao24": "735026",
+      "tracked_from": "2027-01-01T12:02:40+03:30",
+      "tracked_to": "2027-01-01T12:02:40+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "ISP1819": {
       "flight_number": "ISP1819",
       "registration": "EP-JIA",
@@ -10,9 +54,97 @@
       "sources": [
         "flightradar24"
       ]
+    },
+    "KRU2581": {
+      "flight_number": "KRU2581",
+      "registration": "EP-NFA",
+      "type": "F100",
+      "icao24": "7338c1",
+      "tracked_from": "2027-01-01T17:07:06+03:30",
+      "tracked_to": "2027-01-01T17:07:06+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "DZD9435": {
+      "flight_number": "DZD9435",
+      "registration": "EP-DZH",
+      "type": "RJ85",
+      "icao24": "731348",
+      "tracked_from": "2027-01-01T18:14:38+03:30",
+      "tracked_to": "2027-01-01T18:14:38+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "TBZ5650": {
+      "flight_number": "TBZ5650",
+      "registration": "EP-TAG",
+      "type": "B735",
+      "icao24": "735027",
+      "tracked_from": "2027-01-01T18:49:21+03:30",
+      "tracked_to": "2027-01-01T18:49:21+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IRA5308": {
+      "flight_number": "IRA5308",
+      "registration": "EP-IJC",
+      "type": "A332",
+      "icao24": "732543",
+      "tracked_from": "2027-01-01T20:18:20+03:30",
+      "tracked_to": "2027-01-01T20:18:20+03:30",
+      "sources": [
+        "flightradar24"
+      ]
     }
   },
   "departures": {
+    "KRU2580": {
+      "flight_number": "KRU2580",
+      "registration": "EP-NFA",
+      "type": "F100",
+      "icao24": "7338c1",
+      "tracked_from": "2027-01-01T12:26:59+03:30",
+      "tracked_to": "2027-01-01T12:26:59+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "KRU2672": {
+      "flight_number": "KRU2672",
+      "registration": "EP-OPI",
+      "type": "F100",
+      "icao24": "733e09",
+      "tracked_from": "2027-01-01T10:40:32+03:30",
+      "tracked_to": "2027-01-01T11:48:26+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "TKN3135": {
+      "flight_number": "TKN3135",
+      "registration": "EP-LEF",
+      "type": "B733",
+      "icao24": "7330a6",
+      "tracked_from": "2027-01-01T13:23:00+03:30",
+      "tracked_to": "2027-01-01T13:23:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "TBZ5654": {
+      "flight_number": "TBZ5654",
+      "registration": "EP-TAF",
+      "type": "B733",
+      "icao24": "735026",
+      "tracked_from": "2027-01-01T14:30:51+03:30",
+      "tracked_to": "2027-01-01T15:39:56+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "ISP1818": {
       "flight_number": "ISP1818",
       "registration": "EP-JIA",
@@ -22,6 +154,50 @@
       "tracked_to": "2027-01-01T13:42:00+03:30",
       "sources": [
         "flightradar24"
+      ]
+    },
+    "KRU2666": {
+      "flight_number": "KRU2666",
+      "registration": "EP-NFA",
+      "type": "F100",
+      "icao24": "7338c1",
+      "tracked_from": "2027-01-01T19:01:38+03:30",
+      "tracked_to": "2027-01-01T19:26:28+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "TBZ5649": {
+      "flight_number": "TBZ5649",
+      "registration": "EP-TAG",
+      "type": "B735",
+      "icao24": "735027",
+      "tracked_from": "2027-01-01T21:08:48+03:30",
+      "tracked_to": "2027-01-01T21:08:48+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IRA5309": {
+      "flight_number": "IRA5309",
+      "registration": "EP-IJC",
+      "type": "A332",
+      "icao24": "732543",
+      "tracked_from": "2027-01-01T23:46:00+03:30",
+      "tracked_to": "2027-01-02T00:59:49+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SJT8617": {
+      "flight_number": "SJT8617",
+      "registration": "EP-JEK",
+      "type": null,
+      "icao24": "7328ab",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
       ]
     }
   }
